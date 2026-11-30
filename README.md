@@ -3,6 +3,10 @@
 Research code for *Stochastic gravitational-wave backgrounds in simulated LISA
 data: neural separation and SBI-guided likelihood inference*
 
+## Paper
+
+**Paper:** Moslem Ahmadvand and Saeed Ansarifard, *Neural Separation and SBI-Guided Inference of LISA Gravitational-Wave Backgrounds*, [arXiv:2611.35080](https://arxiv.org/abs/2611.35080) [gr-qc].
+
 ## Install
 
 Use Python 3.10 for the paper environment. The workflows use CPU computation.
